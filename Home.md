@@ -1,1 +1,1 @@
-Welcome to the myvids wiki!
+Welcome to the myvids!
